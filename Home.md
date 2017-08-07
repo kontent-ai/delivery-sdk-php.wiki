@@ -1,4 +1,4 @@
 Welcome to the delivery-sdk-php wiki!
 
 Here are some useful getting started guides:
-* [Developing PHP in Visual Studio Code for Dummies](#Developing-PHP-in-Visual-Studio-Code-for-Dummies)
+* [Developing PHP in Visual Studio Code for Dummies](Developing-PHP-in-Visual-Studio-Code-for-Dummies)
