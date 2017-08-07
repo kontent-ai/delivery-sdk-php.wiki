@@ -1,0 +1,79 @@
+This article describes how to set up your tooling if you want a lightweight and free option for developing PHP projects on Windows.
+
+# Install PHP
+1. Download PHP from http://windows.php.net/download/. I'm using the VC14 x64 Non Thread Safe version
+2. Extract it to `c:\php`
+3. Uncomment `extension_dir = “ext”`
+4. Uncomment some basic extensions
+```
+extension=php_bz2.dll
+extension=php_curl.dll
+extension=php_fileinfo.dll
+extension=php_gd2.dll
+extension=php_intl.dll
+extension=php_mbstring.dll
+extension=php_exif.dll
+extension=php_openssl.dll
+```
+# Install XDebug
+1. Go to `c:\php`
+2. `SHIFT`+`Right click` in the folder -> `Open PowerShell window here`
+3. Run `php -i`
+4. Copy the output
+5. Paste it here https://xdebug.org/wizard.php and follow the instructions which basically say:
+6. Click download
+7. Extract it to `C:\php\ext`
+8. Adjust `c:\php\php.ini`
+The XDebug section can look like this:
+```
+[XDebug]
+zend_extension = php_xdebug-2.5.4-7.1-vc14-nts-x86_64.dll
+xdebug.default_enable = 1
+xdebug.scream = 1
+xdebug.coverage_enable = 1
+xdebug.profiler_enable = 0
+xdebug.profiler_enable_trigger = 1
+xdebug.profiler_output_dir = "C:\php\profiles"
+xdebug.remote_enable = 1
+xdebug.remote_autostart  = 1
+xdebug.remote_host=127.0.0.1
+xdebug.remote_port = 9000
+```
+9. Add `c:\php` to your PATH environment variable
+10. Add key: `XDEBUG_CONFIG` with value: `idekey=VSCODE` to your System Variables
+
+# Install Visual Studio Code
+1. Download and install VS Code https://code.visualstudio.com/
+2. Learn `CTRL`+`SHIFT`+`P` to run any command (aka Command Palette)
+3. Use the Command Palette shortcut and search for "Inst Ext"
+4. Install the following extensions:
+* [Composer](https://marketplace.visualstudio.com/items?itemName=ikappas.composer)
+  * You can also download it separately: https://getcomposer.org/download/
+* [PHPUnit](https://marketplace.visualstudio.com/items?itemName=emallin.phpunit)
+  * Can be installed also via Composer by running `composer global require phpunit/phpunit`
+* [PHP IntelliSense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
+* [PHP Debug](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)
+* [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
+5. Use the Command Palette to "Open User Settings"
+6. Configure PHP-related settings
+```
+{
+    "php.executablePath": "C:\\php\\php.exe",
+    "php.validate.executablePath": "C:\\php\\php.exe",
+    "php.validate.enable": true,
+    "php.validate.run": "onType",
+    "phpunit.execPath": "C:\\Users\\<yourusername>\\AppData\\Roaming\\Composer\\vendor\\bin\\phpunit.bat",
+    "phpunit.args": [ ]
+}
+```
+
+# Done
+You're ready to start coding in PHP!
+
+# Useful articles
+Some other articles that might help you set up your local environment:
+- [Woah! I switched to Windows and it’s awesome for PHP development](https://www.newmediacampaigns.com/blog/woah-i-switched-to-windows-and-its-awesome-for-php-development)
+- [Configuring Visual Studio Code for PHP development](https://blogs.msdn.microsoft.com/nicktrog/2016/02/11/configuring-visual-studio-code-for-php-development/)
+- [PHP Programming with VS Code](https://code.visualstudio.com/docs/languages/php)
+- [VS Code PHP Unit Extension Documentation](https://github.com/elonmallin/vscode-phpunit)
+- [VS Code PHP Debug Extension Documentation](https://github.com/felixfbecker/vscode-php-debug)
