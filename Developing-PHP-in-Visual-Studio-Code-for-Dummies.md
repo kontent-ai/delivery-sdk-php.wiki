@@ -3,8 +3,9 @@ This article describes how to set up your tooling if you want a lightweight and 
 # Install PHP
 1. Download PHP from http://windows.php.net/download/. I'm using the VC14 x64 Non Thread Safe version
 2. Extract it to `c:\php`
-3. Uncomment `extension_dir = “ext”`
-4. Uncomment some basic extensions
+3. Copy contents of `php.ini-production` to `php.ini`
+4. Edit `php.ini` and uncomment `extension_dir = “ext”`
+5. Uncomment some basic extensions
 ```
 extension=php_bz2.dll
 extension=php_curl.dll
