@@ -1,4 +1,6 @@
+_The guide is in progress ..._
+
 ## Prerequisities
-* php
+* PHP
 * JetBrains WebStorm
 * Composer
