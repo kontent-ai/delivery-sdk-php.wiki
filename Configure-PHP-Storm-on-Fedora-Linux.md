@@ -13,6 +13,6 @@ This guide describe how to configure and run SDK in [JetBrans WebStorm](https://
 
 You should get installed version similar to:
 
-`PHP 7.1.9 (cli) (built: Sep  6 2017 11:45:26) ( NTS )`
+`PHP 7.1.9 (cli) (built: Sep  6 2017 11:45:26) ( NTS )\n`
 `Copyright (c) 1997-2017 The PHP Group`
 `Zend Engine v3.1.0, Copyright (c) 1998-2017 Zend Technologies`
