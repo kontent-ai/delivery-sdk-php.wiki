@@ -1,6 +1,4 @@
-_The guide is in progress ..._
-
-This guide describe how to configure and run SDK in [JetBranis WebStorm](https://www.jetbrains.com/webstorm/) on Linux. It has been written on [Fedora Linux 26](https://getfedora.org) and tested on [Ubuntu 17.04](https://www.ubuntu.com).
+This guide describe how to configure and run SDK in [JetBranis WebStorm](https://www.jetbrains.com/webstorm/) on Linux. It has been written for [Fedora Linux 26](https://getfedora.org) and tested on [Ubuntu 17.04](https://www.ubuntu.com).
 
 ## Prerequisites</summary>
 * PHP
@@ -48,20 +46,20 @@ After successful update is the easiest way to restart the IDE and finish configu
 ### Initialize Composer
 IDE will inform you about needed initialization:
 
-_TODO: ADD 01ComposerInitializationInfo.png_
+![Composer Initialization Info](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/01ComposerInitializationInfo.png)
 
 Simply click to Initialize and let the IDE use suggested values:
 
-_TODO: ADD 02PathToComposer.png_
+![Path to Composer](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/02PathToComposer.png)
 
 ### Configure Tests run configuration
 The final step is create test configuration. In a Project tree right click on the tests folder and choose "Run 'tests'" from the menu. An edit dialog will be displayed:
 
-_TODO: ADD 03EditConfigurationDialog.png_
+![Edit Configuration Dialog](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/03EditConfigurationDialog.png)
 
 Choose the fix and setup "PHP language level" and "CLI Interpreter" in this way:
 
-_TODO: ADD 04PHPStormInterpreterSettings.png_
+![Interpreter Settings](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/04PHPStormInterpreterSettings.png)
 
 Until now you can run PHPUnit tests.
 
