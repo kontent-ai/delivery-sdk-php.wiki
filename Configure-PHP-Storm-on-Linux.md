@@ -24,7 +24,7 @@ Composer is PHP package management system. You can install it via terminal from 
 # Fedora
 sudo dnf install composer
 # Ubuntu
-apt-get install composer
+sudo apt install composer
 ````
 After installation you can check correct state in a terminal:
 ```
@@ -69,4 +69,4 @@ Install XDebug in a terminal:
 # Fedora
 sudo dnf install php-xdebug
 # Ubuntu
-sudo apt-get install php-xdebug
+sudo apt install php-xdebug
