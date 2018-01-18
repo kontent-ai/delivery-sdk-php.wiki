@@ -43,7 +43,7 @@ class CustomContentLinkUrlResolver implements ContentLinkUrlResolverInterface
 {
     public function resolveLinkUrl($link)
     {
-        if ($link->contentTypeCodeName === "accessory") {
+        if ($link->contentTypeCodeName == "accessory") {
             return "/accessories/". $link->urlSlug;
         }
 
