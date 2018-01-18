@@ -7,5 +7,6 @@ Welcome to the delivery-sdk-php wiki!
   * [Doing PHP stuff on Windows with VS Code](Doing-PHP-stuff-on-Windows-with-VS-Code)
   * [Configure PHPStorm on Linux](Configuring-PHP-Storm-on-Linux)
   * [Generating API reference](Generate-documentation-manually)
-* [Resolving links to content items](Resolving-links-to-content-items)
+* **Customization and extensibility**
+  * [Resolving links to content items](Resolving-links-to-content-items)
 
