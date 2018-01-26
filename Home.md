@@ -9,6 +9,7 @@ Welcome to the delivery-sdk-php wiki!
   * [Generating API reference](Generate-documentation-manually)
 * **Customization and extensibility**
   * [Resolving links to content items](Resolving-links-to-content-items)
+  * [Modular content items resolving in Rich text](Modular-content-items-resolving-in-Rich-text)
 
 ***
 
