@@ -57,3 +57,5 @@ For a test to be discovered:
 
 # Running
 * https://technet.microsoft.com/en-us/library/hh994592(v=ws.11).aspx
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Doing-PHP-stuff-on-Windows-with-VS-Code?pixel)
