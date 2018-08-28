@@ -81,3 +81,5 @@ Some other articles that might help you set up your local environment:
 - [PHP Programming with VS Code](https://code.visualstudio.com/docs/languages/php)
 - [VS Code PHP Unit Extension Documentation](https://github.com/elonmallin/vscode-phpunit)
 - [VS Code PHP Debug Extension Documentation](https://github.com/felixfbecker/vscode-php-debug)
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Developing-PHP-in-Visual-Studio-Code-for-Dummies?pixel)
