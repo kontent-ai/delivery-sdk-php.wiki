@@ -70,3 +70,5 @@ Install XDebug via a terminal:
 sudo dnf install php-xdebug
 # Ubuntu
 sudo apt install php-xdebug
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Configuring-PHP-Storm-on-Linux?pixel)
