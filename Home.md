@@ -26,3 +26,5 @@ Welcome to the delivery-sdk-php wiki!
 
 ## Forums
 * [Kentico Cloud Community Forums](https://forums.kenticocloud.com/)
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Home?pixel)
