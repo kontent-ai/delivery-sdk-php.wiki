@@ -33,14 +33,14 @@ For example, let's say you want to add YouTube videos to your article. In such a
 
 ## Implementing a resolver
 
-Your resolver must implement the `InlineModularContentResolverInterface` interface, which defines the `resolveInlineModularContent()` method for resolving modular content items to HTML markup.
+Your resolver must implement the `InlineLinkedItemsResolverInterface` interface, which defines the `resolveInlineLinkedItems()` method for resolving linked items to HTML markup.
 
 **Note**: We recommend to return a valid HTML5 fragment.
 
 ```php
-class CustomModularContentResolver implements InlineModularContentResolverInterface
+class CustomLinkedItemsResolver implements InlineLinkedItemsResolverInterface
 {
-    public function resolveInlineModularContent($input, $item)
+    public function resolveInlineLinkedItems($input, $item)
     {
         if(empty($item)){
             return $input; 
@@ -60,7 +60,7 @@ If the resolver or the content item itself is not available, the object referenc
 
 When are content items available?
 
-* For live environment, a content item is available when published, and unavailable when deleted or unpublished.
+* For the live environment, a content item is available when published, and unavailable when deleted or unpublished.
 * For preview environment, a content item is available when it exists in the project inventory, and unavailable when deleted.
 
 ## Registering a resolver
@@ -75,13 +75,13 @@ $client->inlineLinkedItemsResolver= new CustomLinkedItemsResolver();
 
 ### Custom default resolver
 
-If you need to customize the application behavior for cases when no resolution for type exists, you need to extend the `resolveInlineModularContent` method by the default statement.
+If you need to customize the application behavior for cases when no resolution for type exists, you need to extend the `resolveInlineLinkedItems` method by the default statement.
 
 ```php
 // Sample resolver implementation
-class CustomModularContentResolver  implements InlineModularContentResolverInterface
+class CustomLinkedItemsResolver implements InlineLinkedItemsResolverInterface
 {
-    public function resolveInlineModularContent($input, $item)
+    public function resolveInlineLinkedItems($input, $item)
     {
         if(empty($item)){
             return $input; 
@@ -115,4 +115,4 @@ The HTML output of your content item resolver is now included in the Rich text.
 <div><iframe type=\"text/html\" width=\"640\" height=\"385\" style=\"display:block; margin: auto; margin-top:30px ; margin-bottom: 30px\" src=\"https://www.youtube.com/embed/wZZ7oFKsKzY?autoplay=1\" frameborder=\"0\"></iframe></div>
 ```
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Modular-content-items-resolving-in-Rich-text?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Linked-items-resolving-in-Rich-text?pixel)
