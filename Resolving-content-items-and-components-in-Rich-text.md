@@ -15,9 +15,9 @@ This page describes how to resolve content items and components inside Rich text
 
 ## Items and components in Rich text
 
-[Rich text elements](https://developer.kenticocloud.com/v1/reference#section-rich-text-element) in Kentico Cloud can contain other content items and components. For example, if you write a blog post, you might want to insert a video or testimonial to a specific place in your article. Items and components are resolved using the same mechanism; your application does not need to differentiate them. 
+[Rich text elements](https://developer.kenticocloud.com/v1/reference#section-rich-text-element) in Kentico Cloud can contain other content items and components. For example, if you write a blog post, you might want to insert a video or testimonial to a specific place in your article.
 
-*Note*: You can learn more about the differences between items and components in our [API Reference](https://developer.kenticocloud.com/v1/reference#linked-content). 
+*Note*: Items and components are resolved using the same mechanism; your application does not need to differentiate them.  You can learn more about the differences between items and components in our [API Reference](https://developer.kenticocloud.com/v1/reference#linked-content). 
 
 Without adjusting your application, any content item or component in a Rich text element will resolve to an empty object reference, which won't be rendered on the page.
 
