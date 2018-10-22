@@ -11,21 +11,23 @@
 
 ## Introduction
 
-This page describes how to resolve inline linked content items in Rich text fields.
+This page describes how to resolve content items and components inside Rich text elements.
 
-## Linked items in Rich text
+## Items and components in Rich text
 
-[Rich text elements](http://help.kenticocloud.com/authoring-experience-and-collaboration/creating-content/authoring-content-in-the-rich-text-editor#adding-linked-items) in Kentico Cloud can contain other content items included as content modules. For example, if you write a blog post, you might want to insert a video or testimonial to a specific place in your article.
+[Rich text elements](https://developer.kenticocloud.com/v1/reference#section-rich-text-element) in Kentico Cloud can contain other content items and components. For example, if you write a blog post, you might want to insert a video or testimonial to a specific place in your article. Items and components are resolved using the same mechanism; your application does not need to differentiate them. 
 
-Without adjusting your application, any content module in a Rich text element will resolve to an empty object reference, which won't be rendered on the page.
+*Note*: You can learn more about the differences between items and components in our [API Reference](https://developer.kenticocloud.com/v1/reference#linked-content). 
+
+Without adjusting your application, any content item or component in a Rich text element will resolve to an empty object reference, which won't be rendered on the page.
 
 ```html
 <object type="application/kenticocloud" data-type="item" data-codename="donate_with_us"></object>
 ```
 
-To display the content module in the rich text on your website, you need to define exactly how it should be rendered:
+To display the content in the rich text on your website, you need to define exactly how it should be rendered:
 
-1. [Implement](#implementing-a-resolver) an inline linked items content resolver
+1. [Implement](#implementing-a-resolver) a content resolver
 2. [Register](#registering-a-resolver) the resolver within the `DeliveryClient` instance
 3. [Retrieve](#retrieving-rich-text-content) content of a Rich text element
 
@@ -33,7 +35,7 @@ For example, let's say you want to add YouTube videos to your article. In such a
 
 ## Implementing a resolver
 
-Your resolver must implement the `InlineLinkedItemsResolverInterface` interface, which defines the `resolveInlineLinkedItems()` method for resolving linked items to HTML markup.
+Your resolver must implement the `InlineLinkedItemsResolverInterface` interface, which defines the `resolveInlineLinkedItems()` method for resolving items and components to HTML markup.
 
 **Note**: We recommend to return a valid HTML5 fragment.
 
@@ -62,6 +64,8 @@ When are content items available?
 
 * For the live environment, a content item is available when published, and unavailable when deleted or unpublished.
 * For preview environment, a content item is available when it exists in the project inventory, and unavailable when deleted.
+
+Components are an integral part of their content items and are always present in the response.
 
 ## Registering a resolver
 
@@ -99,7 +103,7 @@ class CustomLinkedItemsResolver implements InlineLinkedItemsResolverInterface
 
 ## Retrieving Rich text content
 
-Now, when you retrieve the content of a Rich text element via a property, content modules based on the *Youtube video* will be resolved correctly.
+Now, when you retrieve the content of a Rich text element via a property, items and components based on the *Youtube video* will be resolved correctly.
 
 ```php
 // Retrieves the 'Coffee beverages explained' article
