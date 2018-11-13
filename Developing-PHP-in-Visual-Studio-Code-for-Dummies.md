@@ -71,11 +71,11 @@ xdebug.remote_port = 9000
 # Done
 You're ready to start coding in PHP!
 
-# Read more
+[**Part 2: Continue reading about debugging, unit testing, autoloading, bootstrapping...**](https://github.com/Kentico/delivery-sdk-php/wiki/Doing-PHP-stuff-on-Windows-with-VS-Code)
 
-[**Learn more about debugging, unit testing, autoloading, bootstrapping...**](https://github.com/Kentico/delivery-sdk-php/wiki/Doing-PHP-stuff-on-Windows-with-VS-Code)
+# More resources
 
-Some other articles that might help you set up your local environment:
+More detailed resources that helped me assemble this tutorial:
 - [Woah! I switched to Windows and it’s awesome for PHP development](https://www.newmediacampaigns.com/blog/woah-i-switched-to-windows-and-its-awesome-for-php-development)
 - [Configuring Visual Studio Code for PHP development](https://blogs.msdn.microsoft.com/nicktrog/2016/02/11/configuring-visual-studio-code-for-php-development/)
 - [PHP Programming with VS Code](https://code.visualstudio.com/docs/languages/php)
