@@ -1,7 +1,7 @@
-This article describes how to set up your tooling if you want a lightweight and free option for developing PHP projects on Windows.
+This article describes how to set up your tooling if you want a free and lightweight option for developing PHP projects on Windows.
 
 # Install PHP
-1. Download PHP from http://windows.php.net/download/. I'm using the VC14 x64 Non Thread Safe version
+1. Download PHP from http://windows.php.net/download/. I'm using the `VC14 x64 Non Thread Safe` version
 2. Extract it to `c:\php`
 3. Copy contents of `php.ini-production` to `php.ini`
 4. Edit `php.ini` and uncomment `extension_dir = “ext”`
@@ -73,7 +73,7 @@ You're ready to start coding in PHP!
 
 # Read more
 
-[**Learn more about debugging, unit testing, autoloading, bootstrapping...**](Doing-PHP-stuff-on-Windows-with-VS-Code)
+[**Learn more about debugging, unit testing, autoloading, bootstrapping...**](https://github.com/Kentico/delivery-sdk-php/wiki/Doing-PHP-stuff-on-Windows-with-VS-Code)
 
 Some other articles that might help you set up your local environment:
 - [Woah! I switched to Windows and it’s awesome for PHP development](https://www.newmediacampaigns.com/blog/woah-i-switched-to-windows-and-its-awesome-for-php-development)
