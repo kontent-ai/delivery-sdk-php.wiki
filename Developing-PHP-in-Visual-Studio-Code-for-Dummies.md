@@ -47,16 +47,22 @@ xdebug.remote_port = 9000
 1. Download and install VS Code https://code.visualstudio.com/
 2. Learn `CTRL`+`SHIFT`+`P` to run any command (aka Command Palette)
 3. Use the Command Palette shortcut and search for "Inst Ext"
-4. Install the following extensions:
+4. Install Composer into your OS from https://getcomposer.org/doc/00-intro.md#installation-windows
+* You might experience error during installation, validate the `php_xdebug-XYZ.dll` file name from error is the same as in the `C:\php\ext` dir. Change name or config appropriately.
+5. Install the following extensions:
 * [Composer](https://marketplace.visualstudio.com/items?itemName=ikappas.composer)
   * You can also download it separately: https://getcomposer.org/download/
+  * You must set composer.executablePath user setting as:
+`"composer.executablePath": "C:\\ProgramData\\ComposerSetup\\bin\\composer.bat"`
+  * You will be unable to use this plugin unless you configure this setting before first use.
+  * Validate correct settings via `Composer: Validate`
 * [PHPUnit](https://marketplace.visualstudio.com/items?itemName=emallin.phpunit)
   * Can be installed also via Composer by running `composer global require phpunit/phpunit`
 * [PHP IntelliSense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
 * [PHP Debug](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)
 * [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
-5. Use the Command Palette to "Open User Settings"
-6. Configure PHP-related settings
+6. Use the Command Palette to "Open User Settings"
+7. Configure PHP-related settings
 ```
 {
     "php.executablePath": "C:\\php\\php.exe",
