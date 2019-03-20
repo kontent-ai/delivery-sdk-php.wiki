@@ -25,8 +25,7 @@ extension=php_openssl.dll
 5. Paste it here https://xdebug.org/wizard.php and follow the instructions which basically say:
 6. Click download
 7. Extract it to `C:\php\ext`
-8. Adjust `c:\php\php.ini`
-The XDebug section can look like this:
+8. Open `c:\php\php.ini` and append the XDebug section to the end of the file (if it's already there, adjust it accordingly):
 ```
 [XDebug]
 zend_extension = php_xdebug-2.5.4-7.1-vc14-nts-x86_64.dll
