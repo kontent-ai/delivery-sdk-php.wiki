@@ -20,6 +20,7 @@ extension=php_openssl.dll
 1. Go to `c:\php`
 2. `SHIFT`+`Right click` in the folder -> `Open PowerShell window here`
 3. Run `php -i`
+  - alternatively (if you receive `'php' not recognized`), run `c:\php\php.exe`, input `phpinfo();` and press Enter
 4. Copy the output
 5. Paste it here https://xdebug.org/wizard.php and follow the instructions which basically say:
 6. Click download
