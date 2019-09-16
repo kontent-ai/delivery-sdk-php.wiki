@@ -17,11 +17,11 @@ Welcome to the delivery-sdk-php wiki!
 * [Kentico Kontent blog](https://kontent.ai/blog)
 
 ## Documentation
-* [Kentico Cloud Docs](https://docs.kenticocloud.com/)
+* [Kentico Kontent Docs](https://docs.kontent.ai/)
 * [API Reference](https://developer.kenticocloud.com/reference)
 
 ## Product roadmap
-* [Kentico Cloud Roadmap](https://portal.productboard.com/kenticocloud)
+* [Kentico Kontent Roadmap](https://portal.productboard.com/kenticocloud)
 
 
 ![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Home?pixel)
