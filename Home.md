@@ -14,7 +14,7 @@ Welcome to the delivery-sdk-php wiki!
 ***
 
 ## Blog
-* [Kentico Cloud blog](https://kenticocloud.com/blog)
+* [Kentico Kontent blog](https://kontent.ai/blog)
 
 ## Documentation
 * [Kentico Cloud Docs](https://docs.kenticocloud.com/)
