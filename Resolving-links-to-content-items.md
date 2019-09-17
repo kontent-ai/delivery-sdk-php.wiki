@@ -1,3 +1,5 @@
+# Resolving links to content items
+
 ## Contents
 
 <!-- TOC -->
@@ -11,7 +13,7 @@
 
 ## Content links
 
-[Rich text elements](http://help.kenticocloud.com/authoring-experience-and-collaboration/creating-content/working-with-the-rich-text-editor#rich-text-editor-shortcuts) in Kentico Cloud can contain links to other content items. For example, if you run a blog, these content item links might represent hyperlinks to other blog posts or your contact page.
+[Rich text elements](https://developer.kenticocloud.com/reference#content-type-element-object) in Kentico Cloud can contain links to other content items. For example, if you run a blog, these content item links might represent hyperlinks to other blog posts or your contact page.
 
 Without adjusting your project, any link in a Rich text element that points to a content item will contain an empty value.
 
@@ -22,8 +24,8 @@ Without adjusting your project, any link in a Rich text element that points to a
 To make sure such links resolve correctly on your website, you need to complete these steps:
 
 1. Implement a content link URL resolver
-2. Register the resolver within the `DeliveryClient` instance
-3. Retrieve content of a Rich text element
+1. Register the resolver within the `DeliveryClient` instance
+1. Retrieve content of a Rich text element
 
 ## Implementing a resolver
 
@@ -61,7 +63,6 @@ class CustomContentLinkUrlResolver implements ContentLinkUrlResolverInterface
 When building the resolver logic, you can use the `link` parameter in your code.
 
 The `link` parameter provides the following information about the linked content item:
-
 
 Property | Description | Example
 ---------|-------------|--------
