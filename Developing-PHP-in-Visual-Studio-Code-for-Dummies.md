@@ -76,7 +76,7 @@ xdebug.remote_port = 9000
 # Done
 You're ready to start coding in PHP!
 
-[**Part 2: Continue reading about debugging, unit testing, autoloading, bootstrapping...**](https://github.com/Kentico/delivery-sdk-php/wiki/Doing-PHP-stuff-on-Windows-with-VS-Code)
+[**Part 2: Continue reading about debugging, unit testing, autoloading, bootstrapping...**](https://github.com/Kentico/kontent-delivery-sdk-php/wiki/Doing-PHP-stuff-on-Windows-with-VS-Code)
 
 # More resources
 
@@ -87,4 +87,4 @@ More detailed resources that helped me assemble this tutorial:
 - [VS Code PHP Unit Extension Documentation](https://github.com/elonmallin/vscode-phpunit)
 - [VS Code PHP Debug Extension Documentation](https://github.com/felixfbecker/vscode-php-debug)
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Developing-PHP-in-Visual-Studio-Code-for-Dummies?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Developing-PHP-in-Visual-Studio-Code-for-Dummies?pixel)
