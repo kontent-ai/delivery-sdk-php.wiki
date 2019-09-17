@@ -46,20 +46,20 @@ After a successful update, please restart the IDE and finish the configuration.
 ### Initializing Composer
 The IDE will ask for Composer initialization:
 
-![Composer Initialization Info](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/01ComposerInitializationInfo.png)
+![Composer Initialization Info](https://github.com/Kentico/kontent-delivery-sdk-php/blob/master/wiki/img/01ComposerInitializationInfo.png)
 
 Simply click "Initialize" and let the IDE use the suggested values:
 
-![Path to Composer](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/02PathToComposer.png)
+![Path to Composer](https://github.com/Kentico/kontent-delivery-sdk-php/blob/master/wiki/img/02PathToComposer.png)
 
 ### Setting up the Tests Run configuration
 The final step is to create a test configuration. In the Project Tree, right click the tests folder and choose "Run 'tests'" from the menu. An edit dialog will appear:
 
-![Edit Configuration Dialog](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/03EditConfigurationDialog.png)
+![Edit Configuration Dialog](https://github.com/Kentico/kenico-delivery-sdk-php/blob/master/wiki/img/03EditConfigurationDialog.png)
 
 Choose fix and setup "PHP language level" and "CLI Interpreter" this way:
 
-![Interpreter Settings](https://github.com/Kentico/delivery-sdk-php/blob/master/wiki/img/04PHPStormInterpreterSettings.png)
+![Interpreter Settings](https://github.com/Kentico/kontent-delivery-sdk-php/blob/master/wiki/img/04PHPStormInterpreterSettings.png)
 
 Since now, it's possible to run PHPUnit tests.
 
@@ -71,4 +71,4 @@ sudo dnf install php-xdebug
 # Ubuntu
 sudo apt install php-xdebug
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Configuring-PHP-Storm-on-Linux?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Configuring-PHP-Storm-on-Linux?pixel)
