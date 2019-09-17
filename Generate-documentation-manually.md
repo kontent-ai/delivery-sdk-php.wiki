@@ -19,8 +19,8 @@ Source: https://phpdoc.org/
 ````
 A complete example
 ````
-/usr/bin/php /usr/bin/phpdoc -d /home/radoslavc/PhpstormProjects/delivery-sdk-php/src/ -t /home/radoslavc/PhpstormProjects/delivery-sdk-php/phpdocs/docs
+/usr/bin/php /usr/bin/phpdoc -d /home/radoslavc/PhpstormProjects/kontent-delivery-sdk-php/src/ -t /home/radoslavc/PhpstormProjects/kontent-delivery-sdk-php/phpdocs/docs
 ````
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-php/wiki/Generate-documentation-manually?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Generate-documentation-manually?pixel)
 
