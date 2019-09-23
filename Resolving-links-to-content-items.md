@@ -13,7 +13,7 @@
 
 ## Content links
 
-[Rich text elements](https://developer.kenticocloud.com/reference#content-type-element-object) in Kentico Cloud can contain links to other content items. For example, if you run a blog, these content item links might represent hyperlinks to other blog posts or your contact page.
+[Rich text elements](https://developer.kenticocloud.com/reference#content-type-element-object) in Kentico Kontent can contain links to other content items. For example, if you run a blog, these content item links might represent hyperlinks to other blog posts or your contact page.
 
 Without adjusting your project, any link in a Rich text element that points to a content item will contain an empty value.
 
@@ -29,7 +29,7 @@ To make sure such links resolve correctly on your website, you need to complete 
 
 ## Implementing a resolver
 
-Your resolver must implement the `ContentLinkUrlResolverInterface` interface, which defines two methods  for resolving URLs to content items, `ResolveLinkUrl` and `ResolveBrokenLinkUrl`.
+Your resolver must implement the `ContentLinkUrlResolverInterface` interface, which defines two methods for resolving URLs to content items, `ResolveLinkUrl` and `ResolveBrokenLinkUrl`.
 
 * **ResolveLinkUrl** – used when the linked content item is available.
 * **ResolveBrokenLinkUrl** – used when the linked content item is not available.
