@@ -20,4 +20,4 @@
 
 * Administrator account [kentico-bot](https://github.com/kentico-bot) is connected to Kentico account on [Packagist](https://packagist.org).
     * This allows packagist to register the webhook for new tag creation using [Packagist application](https://github.com/settings/connections/applications/a059f127e1c09c04aa5a)
-    * For every created tag there is a new release mage in [Packagist](https://github.com/settings/connections/applications/a059f127e1c09c04aa5a)
+    * For every created tag there is a new release mage in [Packagist](https://packagist.org/packages/kentico/kontent-delivery-sdk-php)
