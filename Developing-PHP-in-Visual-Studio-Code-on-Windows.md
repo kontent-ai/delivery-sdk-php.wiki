@@ -1,5 +1,3 @@
-# Developing PHP in Visual Studio Code on Windows
-
 This article describes how to set up your tooling if you want a free and lightweight option for developing PHP projects on Windows.
 
 ## Install PHP
