@@ -94,4 +94,4 @@ sudo dnf install php-xdebug
 sudo apt install php-xdebug
 ```
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Configuring-PHP-Storm-on-Linux?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Developing-PHP-in-PHP-Storm-on-Linux?pixel)
