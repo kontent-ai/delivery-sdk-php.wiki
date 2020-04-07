@@ -69,4 +69,4 @@ For a test to be discovered:
 
 * [https://technet.microsoft.com/en-us/library/hh994592(v=ws.11).aspx](https://technet.microsoft.com/en-us/library/hh994592(v=ws.11).aspx)
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/PHP-101--on-Windows-with-VS-Code?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Doing-PHP-Stuff-on-Windows-with-VS-Code?pixel)
