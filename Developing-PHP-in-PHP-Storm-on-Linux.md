@@ -1,5 +1,3 @@
-# Configuring PHP Storm on Linux
-
 This guide describes how to configure and run the PHP SDK in [JetBranis WebStorm](https://www.jetbrains.com/webstorm/) on Linux. It has been written for [Fedora Linux 26](https://getfedora.org) and tested on [Ubuntu 17.04](https://www.ubuntu.com).
 
 ## Prerequisites</summary>
