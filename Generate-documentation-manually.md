@@ -4,11 +4,14 @@
 
 ### phpDocumentator
 
-Install phpDocumentator with PEAR.
+[Install phpDocumentator](https://docs.phpdoc.org/3.0/guide/getting-started/installing.html)
+* Use PHAR download
+
+Linux download:
 
 ```sh
-pear channel-discover pear.phpdoc.org
-pear install phpdoc/phpDocumentor
+wget https://phpdoc.org/phpDocumentor.phar
+chmod +x phpDocumentor.phar
 ```
 
 Source: [https://phpdoc.org/](https://phpdoc.org/)
@@ -16,13 +19,14 @@ Source: [https://phpdoc.org/](https://phpdoc.org/)
 ### Generate documentation from a command line
 
 ```sh
-/usr/bin/php /usr/bin/phpdoc -d $ProjectFileDir$/src/ -t $ProjectFileDir$/phpdocs/docs
+php phpDocumentor.phar -d $ProjectFileDir$/src/ -t $ProjectFileDir$/phpdocs/docs
 ```
 
 A complete example
 
-```sh
-/usr/bin/php /usr/bin/phpdoc -d /home/radoslavc/PhpstormProjects/kontent-delivery-sdk-php/src/ -t /home/radoslavc/PhpstormProjects/kontent-delivery-sdk-php/phpdocs/docs
+Windows
+```cmd
+php C:\php\phpDocumentor.phar -d C:\projects\kontent-delivery-sdk-php\src\ -t C:\projects\kontent-delivery-sdk-php\phpdocs\docs
 ```
 
 ![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Generate-documentation-manually?pixel)
