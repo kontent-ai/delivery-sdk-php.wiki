@@ -10,7 +10,8 @@
 * **Customization and extensibility**
   * [Resolving links to content items](Resolving-links-to-content-items)
   * [Resolving content items and components in Rich text](Resolving-content-items-and-components-in-Rich-text)
-
+* **Release process**
+  * [How to publish a new release](How-to-publish-new-release)
 ---
 
 ## Blog
