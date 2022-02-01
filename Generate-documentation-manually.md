@@ -28,5 +28,3 @@ Windows
 ```cmd
 php C:\php\phpDocumentor.phar -d C:\projects\kontent-delivery-sdk-php\src\ -t C:\projects\kontent-delivery-sdk-php\phpdocs\docs
 ```
-
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Generate-documentation-manually?pixel)
