@@ -1,29 +1,29 @@
-This article describes how to set up your tooling if you want a free and lightweight option for developing PHP projects on Windows.
+This article describes how to set up your tooling if you want a free and lightweight option for developing PHP projects on Windows (tested for PHP 8).
 
 ## Install PHP
 
-1. Download PHP from http://windows.php.net/download/. I'm using the `VC14 x64 Non Thread Safe` version
+1. Download PHP from http://windows.php.net/download/. I'm using the `VC18 x64 Non Thread Safe` version
 1. Extract it to `c:\php`
 1. Copy contents of `php.ini-production` to `php.ini`
 1. Edit `php.ini` and uncomment `extension_dir = “ext”`
 1. Uncomment some basic extensions
 
 ```plain
-extension=php_bz2.dll
-extension=php_curl.dll
-extension=php_fileinfo.dll
-extension=php_gd2.dll
-extension=php_intl.dll
-extension=php_mbstring.dll
-extension=php_exif.dll
-extension=php_openssl.dll
+extension=bz2
+extension=curl
+extension=fileinfo
+extension=gd
+extension=intl
+extension=mbstring
+extension=exif      ; Must be after mbstring as it depends on it
+extension=openssl
 ```
 
 ## Install XDebug
 
 1. Go to `c:\php`
 1. `SHIFT`+`Right click` in the folder -> `Open PowerShell window here`
-1. Run `php -i` (alternatively, in case you receive `'php' not recognized`, run `c:\php\php.exe`, input `phpinfo();` and press Enter)
+1. Run `php -a` (alternatively, in case you receive `'php' not recognized`, run `c:\php\php.exe`, input `phpinfo();` and press Enter)
 1. Copy the output
 1. Paste it here https://xdebug.org/wizard.php and follow the instructions which basically say:
 1. Click download
@@ -32,7 +32,7 @@ extension=php_openssl.dll
 
     ```plain
     [XDebug]
-    zend_extension = php_xdebug-2.5.4-7.1-vc14-nts-x86_64.dll
+    zend_extension = php_xdebug-3.1.3-8.0-vs16-nts-x86_64.dll ; Use the name of the DLL you copied to ext folder
     xdebug.default_enable = 1
     xdebug.scream = 1
     xdebug.coverage_enable = 1
@@ -67,7 +67,7 @@ extension=php_openssl.dll
     * [PHP IntelliSense](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense)
     * [PHP Debug](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)
     * [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
-1. Use the Command Palette to "Open User Settings"
+1. Use the Command Palette to "Open User Settings (JSON)"
 1. Configure PHP-related settings
 
     ```json
@@ -96,5 +96,3 @@ More detailed resources that helped me assemble this tutorial:
 * [PHP Programming with VS Code](https://code.visualstudio.com/docs/languages/php)
 * [VS Code PHP Unit Extension Documentation](https://github.com/elonmallin/vscode-phpunit)
 * [VS Code PHP Debug Extension Documentation](https://github.com/felixfbecker/vscode-php-debug)
-
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-delivery-sdk-php/wiki/Developing-PHP-in-Visual-Studio-Code-for-Dummies?pixel)
